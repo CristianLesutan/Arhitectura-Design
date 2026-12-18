@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background: #d90000;
+    background: linear-gradient(0deg, rgba(217, 0, 0, 0.5) 0%, rgba(255, 237, 224, 0.5) 50%, rgba(255, 198, 77, 0.5) 100%);
+    padding: 12px;
+}
+
+nav {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    padding: 15px;
+    background-color: #EDB506;
+}
+
+.extnav a {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.intnav {
+    background-image: url(doggo.jpg);
+    background-repeat: no-repeat;
+    background-position: left;
+}
+
+.intnav a {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 90px;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+p {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 27px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Jaro", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1 {
+    text-align: center;
+    font-size: 55px;
+    font-style: italic;
+    text-decoration: underline;
+    color: #EDB506;
+    padding: 50px 20px;
+    border: 7px solid #EDB506;
+    outline: 7px solid #a70101;
+    background-image: url("patrate.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 100px 10px 30px 10px;
+    border-radius: 90px;
+}
+
+h2,
+h3 {
+    background-color: #ffe896;
+    border-left: 5px solid #E9A23B;
+    font-size: 45px;
+    padding: 15px;
+    border-radius: 7px;
+}
+
+.row {
+    margin-bottom: 30px;
+}
+
+.card {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgba(75, 51, 14, 0.2);
+    margin-bottom: 15px;
+    margin-top: 15px;
+    padding: 7px;
+    border-radius: 12px;
+}
+
+.pret {
+    background-color: #E9A23B;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.card img {
+    border-radius: 8px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.badge {
+    font-size: 25px;
+    font-style: italic;
+    margin-bottom: 7px;
+    background-color: #E9A23B;
+    color: #333333;
+    margin-right: 5px;
+}
+
+#servicii-de-arhitectură .row {
+    display: flex;
+    align-items: stretch;
+}
+
+#servicii-de-arhitectură .row>div {
+    display: flex;
+}
+
+#servicii-de-arhitectură .row .card {
+    width: 100%;
+    height: calc(100% - 20px);
+    display: flex;
+    flex-direction: column;
+}
+
+#servicii-de-arhitectură .row .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+}
+
+#servicii-de-arhitectură .row .card h3 {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+}
+
+
+#viziune-si-abordare .row {
+    display: flex;
+    align-items: stretch;
+}
+
+#viziune-si-abordare .row .viz {
+    display: flex;
+}
+
+#viziune-si-abordare .row .card {
+    width: 100%;
+    height: calc(100% - 20px);
+}
+
+#viziune-si-abordare .row img {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    object-fit: cover;
+    object-position: center;
+}
+
+#proiectul-tau p {
+    margin-top: 15px;
+}
+
+#proiectul-tau img {
+    border-radius: 100px;
+    border: 10px solid #ffa2a6;
+    object-fit: cover;
+    object-position: center;
+}
+
+footer {
+    background-image: url(dog.jpg);
+    background-color: #CB0008;
+    background-repeat: no-repeat;
+    background-position: left;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+footer h2 {
+    background-color: #a70101;
+    border-left: 5px solid #680101;
+    color: white;
+    font-size: 35px;
+    padding: 15px;
+    border-radius: 7px;
+}
+
+footer img {
+    width: 70px;
+    object-fit: cover;
+    object-position: center;
+}
+
+footer .copyright {
+    background-color: #680101;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+footer p {
+    color: white;
+}
